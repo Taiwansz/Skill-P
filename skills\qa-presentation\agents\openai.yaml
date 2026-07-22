@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Presentation"
+  short_description: "Review decks for visual and content defects"
+  default_prompt: "Use $qa-presentation to inspect and validate this presentation before delivery."

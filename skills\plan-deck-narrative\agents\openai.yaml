@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Deck Narrative"
+  short_description: "Turn a brief into a persuasive slide narrative"
+  default_prompt: "Use $plan-deck-narrative to turn this brief into a coherent slide-by-slide narrative."

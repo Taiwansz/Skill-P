@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Presentation Visuals"
+  short_description: "Create coherent visual assets for slide decks"
+  default_prompt: "Use $generate-presentation-visuals to create the visual assets required by this presentation."

@@ -54,4 +54,3 @@ The validator checks folder names, YAML frontmatter, required skill metadata, an
 ## Compatibility note
 
 The skills are not Microsoft Copilot plugins by themselves. Their instructions can be adapted into a custom agent or orchestration layer, but the host must provide the actual slide, image-generation, browser, and file tools.
-

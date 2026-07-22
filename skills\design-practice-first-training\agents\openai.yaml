@@ -1,0 +1,4 @@
+interface:
+  display_name: "Practice-First Training"
+  short_description: "Design application-heavy beginner training decks"
+  default_prompt: "Use $design-practice-first-training to design an application-heavy beginner training deck."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Presentations"
+  short_description: "Create polished, editable presentation decks"
+  default_prompt: "Use $build-presentations to create a polished, editable slide deck from this brief."

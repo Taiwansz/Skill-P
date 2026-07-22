@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract Brand System"
+  short_description: "Turn brand references into usable design rules"
+  default_prompt: "Use $extract-brand-system to audit these references and produce a presentation-ready brand system."
